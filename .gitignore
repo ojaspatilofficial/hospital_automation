@@ -1,0 +1,55 @@
+# Test and documentation files
+*.md
+!README.md
+!ARCHITECTURE_DIAGRAM.md
+
+# Python cache and virtual env
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+credentials/
+*.pickle
+token.pickle
+calendar_token.pickle
+sheets_token.pickle
+docs_token.pickle
+drive_token.pickle
+
+# Temporary files
+*.log
+*.tmp
+check_*.py
+cleanup_*.py
+clear_*.py
+debug_*.py
+test_*.py
+fix_*.py
+force_*.py
+demo_*.py
+diagnose_*.py
+export_*.py
+inspect_*.py
+delete_*.py
+create_drive_*.py
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
